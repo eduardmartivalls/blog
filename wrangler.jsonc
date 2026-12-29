@@ -1,0 +1,14 @@
+{
+  "name": "blog",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "webmentions-db",
+      "database_id": "63d11ffc-cdae-4209-8481-91feb9659850",
+      "migrations_dir": "drizzle"
+    }
+  ]
+}
+
